@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "beamip"
+version = "1.0.0"
+description = "Python client for the BeamIP proxy API: static ISP, datacenter, rotating and unlimited residential proxies"
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+authors = [{ name = "BeamIP", email = "368787330+BeamIP@users.noreply.github.com" }]
+keywords = ["proxy", "proxies", "residential proxy", "isp proxy", "static residential", "socks5", "beamip", "api"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+  "Topic :: Internet :: Proxy Servers",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://beamip.com"
+Documentation = "https://beamip.com/api-docs"
+Source = "https://github.com/BeamIP/beamip-sdk-python"
+
+[tool.setuptools]
+packages = ["beamip"]
+
+[tool.setuptools.package-data]
+beamip = ["py.typed"]
